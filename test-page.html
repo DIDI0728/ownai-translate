@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OwnAI Translate · 格式测试页</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0;
+    background: #fff;
+    color: #1f2328;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial,
+      "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  .banner {
+    background: #fff8c5;
+    border-bottom: 1px solid #d4a72c;
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+  .banner code { background: rgba(0,0,0,.06); padding: 2px 6px; border-radius: 4px; }
+  .markdown-body {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px 32px 80px;
+  }
+  .markdown-body h1 { border-bottom: 1px solid #d0d7de; padding-bottom: .3em; }
+  .markdown-body h2 { border-bottom: 1px solid #d0d7de; padding-bottom: .3em; }
+  .markdown-body pre {
+    background: #f6f8fa;
+    padding: 16px;
+    border-radius: 6px;
+    overflow: auto;
+    font: 13px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace;
+  }
+  .markdown-body code {
+    background: rgba(175,184,193,.2);
+    padding: .2em .4em;
+    border-radius: 6px;
+    font: 85% ui-monospace, SFMono-Regular, Consolas, monospace;
+  }
+  .markdown-body pre code { background: none; padding: 0; }
+  .markdown-body blockquote {
+    margin: 0; padding: 0 1em;
+    border-left: .25em solid #d0d7de;
+    color: #57606a;
+  }
+  .markdown-body table {
+    border-collapse: collapse; width: 100%;
+  }
+  .markdown-body th, .markdown-body td {
+    border: 1px solid #d0d7de; padding: 6px 13px;
+  }
+  .markdown-body img { max-width: 100%; }
+  .issue-box {
+    max-width: 800px; margin: 32px auto 0;
+    padding: 16px 32px;
+    border-top: 1px dashed #d0d7de;
+  }
+</style>
+</head>
+<body>
+
+<div class="banner">
+  ⚠️ 测试说明：本页用于验证 <b>OwnAI Translate · 自有 AI 翻译</b> 在各种文字格式下的
+  双语对照效果。请通过 <code>http://localhost:8899/test-page.html</code> 或
+  <code>http://127.0.0.1:8899/test-page.html</code> 访问（不要用 file:// 双击打开），
+  扩展才会生效。右下角会出现翻译进度与「隐/译」按钮。
+</div>
+
+<div class="markdown-body">
+
+  <h1>Awesome Project — The Best Way to Manage Your Tasks</h1>
+
+  <p>
+    This project helps developers track, organize, and finish their daily tasks
+    with a beautiful command-line interface. It is fast, lightweight, and
+    <strong>works offline</strong> — perfect for <em>remote work</em> and
+    <a href="https://example.com/docs">reading our documentation</a>.
+  </p>
+
+  <h2>Features</h2>
+  <ul>
+    <li>Real-time synchronization across all your devices</li>
+    <li>Smart scheduling with <code>cron</code> expressions</li>
+    <li>Built-in <strong>pomodoro timer</strong> and statistics</li>
+    <li>Keyboard-driven workflow — no mouse required</li>
+  </ul>
+
+  <h2>Quick Start</h2>
+  <ol>
+    <li>Install the package with <code>npm install -g awesome-task</code></li>
+    <li>Run <code>awesome init</code> in your project directory</li>
+    <li>Add your first task: <code>awesome add "write unit tests" --priority high</code></li>
+  </ol>
+
+  <h3>Advanced Usage</h3>
+  <blockquote>
+    <p>
+      Pro tip: combine the <code>--focus</code> flag with your calendar export
+      to automatically block deep-work time in your schedule.
+    </p>
+  </blockquote>
+
+  <h3>Configuration</h3>
+  <table>
+    <thead>
+      <tr><th>Option</th><th>Default</th><th>Description</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><code>theme</code></td><td>dark</td><td>Color theme of the CLI</td></tr>
+      <tr><td><code>reminder</code></td><td>30m</td><td>Remind me before the deadline</td></tr>
+      <tr><td><code>weekstart</code></td><td>monday</td><td>First day of the week</td></tr>
+    </tbody>
+  </table>
+
+  <h4>Installation From Source</h4>
+  <pre><code>git clone https://github.com/example/awesome-project.git
+cd awesome-project
+npm ci
+npm run build
+npm link</code></pre>
+
+  <h4>Notes</h4>
+  <p>
+    这是一个中文段落，当目标语言为简体中文时，扩展应当跳过它，不产生译文块。
+  </p>
+  <p>
+    Mixed 中英混排 text 也是常见情况，比如 "Version 2.0 发布"。
+  </p>
+  <p>
+    访问 https://example.com/api/v1/tasks 以及发送邮件到 support@example.com
+    或 @maintainer 即可联系我们。文件名 README.md、package.json、src/lib/utils.ts
+    这些单 token 内容不应被翻译。
+  </p>
+  <p>
+    Emoji 🚀✨🔥 与特殊符号 —— 注意：这些内容几乎不需要翻译，但应保证页面不被破坏。
+  </p>
+  <p>
+    多行段落使用 &lt;br&gt; 换行：第一行。<br>
+    第二行内容，仍然属于同一个段落。
+  </p>
+  <p>
+    <img src="https://octodex.github.com/images/minion.png" alt="Minion octocat" width="200">
+  </p>
+
+  <hr>
+
+  <p><small>Last updated by @release-bot on 2026-01-15 · MIT License · Stars: 12.3k</small></p>
+
+</div>
+
+<div class="issue-box">
+  <h2>模拟 Issue / PR 评论区</h2>
+
+  <div class="js-issue-title">Fix the flaky timeout in the sync worker</div>
+
+  <div class="js-comment-body">
+    <p>I think the problem is the retry logic: it gives up too early when the
+    network is unstable. Could we increase the backoff to 5 seconds?</p>
+  </div>
+
+  <div class="comment-body">
+    <p>Thanks for the report! We will take a look and ship a fix in
+    <code>v2.1.0</code> next week. 🚀</p>
+  </div>
+
+  <div class="edit-comment-hide">
+    <p>After the fix, please run the integration suite again and confirm
+    everything passes on Windows and Linux.</p>
+  </div>
+</div>
+
+</body>
+</html>

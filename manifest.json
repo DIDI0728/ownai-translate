@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "OwnAI Translate · 自有 AI 翻译",
+  "version": "1.2.0",
+  "description": "用自己的 AI 翻译任意网页。支持双语对照，自动跳过代码块，API Key 仅存本地。",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://api.deepseek.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "OwnAI Translate · 设置"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
